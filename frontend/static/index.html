@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ministerio de Trabajo - Simulación</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">MTAL</div>
+      <div class="links">
+        <a href="#servicios">Servicios</a>
+        <a href="#tramites">Trámites</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <div>
+        <span class="tag">Simulación académica</span>
+        <h1>Ministerio de Trabajo y Atención Laboral</h1>
+        <p>Portal institucional simulado para orientación sobre trámites, horarios, derechos laborales y preguntas frecuentes.</p>
+        <a class="btn" href="#servicios">Ver servicios</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="servicios" class="section">
+      <h2>Servicios institucionales</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Orientación laboral</h3>
+          <p>Información general sobre derechos, obligaciones, salario, jornadas y prestaciones.</p>
+        </article>
+        <article class="card">
+          <h3>Registro de contratos</h3>
+          <p>Guía sobre requisitos básicos para documentar relaciones laborales.</p>
+        </article>
+        <article class="card">
+          <h3>Conciliación laboral</h3>
+          <p>Atención inicial para conflictos entre trabajador y empleador.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tramites" class="section alt">
+      <h2>Trámites destacados</h2>
+      <ul class="list">
+        <li>Registro de contrato laboral.</li>
+        <li>Solicitud de conciliación laboral.</li>
+        <li>Consulta sobre prestaciones laborales.</li>
+        <li>Orientación sobre inspección laboral.</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Preguntas frecuentes</h2>
+      <p>El asistente virtual puede responder preguntas sobre horarios, requisitos, trámites y normativa resumida incluida en la base de conocimiento.</p>
+    </section>
+
+    <section id="contacto" class="section alt">
+      <h2>Contacto</h2>
+      <p>Correo simulado: contacto@mtal-simulacion.edu.gt</p>
+      <p>Horario general: lunes a viernes de 8:00 a 16:00 horas.</p>
+    </section>
+  </main>
+
+  <button id="chat-toggle" class="chat-toggle">💬</button>
+
+  <section id="chat-widget" class="chat-widget hidden">
+    <div class="chat-header">
+      <div>
+        <strong>Asistente Laboral</strong>
+        <small>En línea</small>
+      </div>
+      <button id="chat-close">×</button>
+    </div>
+    <div id="chat-messages" class="chat-messages">
+      <div class="message bot">Hola, soy el asistente virtual del Ministerio de Trabajo. Puedo ayudarte con consultas sobre el Código de Trabajo de Guatemala, derechos laborales, prestaciones, contratos, salarios y trámites institucionales.</div>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" type="text" placeholder="Escribe tu pregunta..." autocomplete="off" />
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
